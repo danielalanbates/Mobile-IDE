@@ -1,0 +1,13 @@
+{
+  "name": "C++ Master Env",
+  "image": "mcr.microsoft.com/devcontainers/cpp:default",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y emscripten libsdl2-dev python3",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools"]
+    }
+  }
+}
